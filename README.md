@@ -27,6 +27,10 @@ There is no compile step. Deploy the full directory to a static hosting provider
 
 The domain `talkieetalk.in` is configured in `CNAME`, canonical URLs, Open Graph metadata, `robots.txt` and `sitemap.xml`. Verify DNS before turning on GitHub Pages HTTPS. Add real app-store links, a verified contact channel and finalized legal documents before launch.
 
+## Android APK downloads
+
+The download page links to the latest GitHub Release asset at `https://github.com/kartik23232312/talkieetalk-website/releases/latest/download/Talkieetalk.apk`. The APK asset name in the release must match this URL exactly. APK files are excluded from regular Git commits because GitHub rejects individual repository files larger than 100 MiB. Keep the local APK and upload it as a release asset instead.
+
 ## SEO
 
 All 11 pages have distinct titles and descriptions plus canonical URLs, Open Graph metadata and a Twitter card. The homepage includes basic `WebSite` JSON-LD. `assets/talkieetalk-social.svg` is the share image. After DNS and HTTPS work, submit the sitemap in the search-console account.
@@ -41,4 +45,4 @@ The form validates required fields in the browser, then explains that delivery i
 
 ## Legal review
 
-Privacy Policy and Terms and Conditions are marked as drafts. Add verified organization details and legal review before publication. Premium benefits are described as configurable; no prices or purchase claims are shown.
+The Terms and Conditions now cover use of this informational website; the operator’s verified legal name, address and jurisdiction still need to be supplied, followed by legal review for launch markets. The Privacy Policy remains a draft because hosting, analytics, app data practices and the responsible entity need verification. Premium benefits are described as configurable; no prices or purchase claims are shown.
