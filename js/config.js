@@ -5,5 +5,5 @@ window.TALKIEETALK_CONFIG={
   apkSize:'151 MiB',
   androidRequirement:'Android 8.0 or later',
   sha256:'824D40E1591CDC5CEACA3E958FA53269B120905F407DCC62B745E484E4378509',
-  playStoreWaitlistEmail:'support@talkieetalk.com'
+  playStoreWaitlistEmail:'support@talkieetalk.in'
 };
