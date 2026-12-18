@@ -3,7 +3,10 @@
     { "source": "/download", "destination": "/download.html" },
     { "source": "/privacy", "destination": "/privacy.html" },
     { "source": "/terms", "destination": "/terms.html" },
-    { "source": "/support", "destination": "/support.html" }
+    { "source": "/support", "destination": "/support.html" },
+    { "source": "/pricing", "destination": "/pricing.html" },
+    { "source": "/refund-policy", "destination": "/refund-policy.html" },
+    { "source": "/contact", "destination": "/contact.html" }
   ],
   "headers": [
     {
