@@ -1,48 +1,23 @@
 # TalkieeTalk website
 
-Responsive static companion site for the TalkieeTalk mobile app, built with plain HTML, CSS and browser JavaScript. It introduces the app and does not implement authentication, messaging, purchases, voice calling or live rooms.
-
-## Project files
-
-- `index.html` — homepage
-- Individual `.html` files — public information pages
-- `css/styles.css` — shared brand system and responsive layouts
-- `js/site.js` — navigation, footer, FAQ, and contact form behavior
-- `js/page-content.js` — content for shared-layout pages
-- `assets/` — favicon and social sharing image
+Responsive static website for the TalkieeTalk English practice app. No package install or build step is needed.
 
 ## Run locally
-
-No package install or build step is needed. Open `index.html` directly or serve the directory with any static server. For example:
 
 ```sh
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
+Open `http://localhost:8000`. The primary pages are `/`, `/download`, `/privacy`, `/terms`, and `/support` (with `.html` equivalents for static hosts that do not support clean URL rewrites).
 
-## Build and deployment
+## Configure the APK
 
-There is no compile step. Deploy the full directory to a static hosting provider, preserving relative paths. Configure HTTPS and a custom domain with the provider, then set DNS as directed by that provider.
+Update `js/config.js` to change the download URL, app version, file size, Android requirement, and SHA-256 checksum. The download page uses that same URL for its QR code. Keep the checksum aligned with the exact APK hosted at that URL. The displayed download count is stored only in each visitor's browser; it is not a global download statistic.
 
-The domain `talkieetalk.in` is configured in `CNAME`, canonical URLs, Open Graph metadata, `robots.txt` and `sitemap.xml`. Verify DNS before turning on GitHub Pages HTTPS. Add real app-store links, a verified contact channel and finalized legal documents before launch.
+The current URL points to the latest GitHub Release asset. The local `Talkieetalk.apk` file is about 151 MiB and is excluded from regular Git commits because GitHub rejects individual files larger than 100 MiB. Publish APK releases as a GitHub Release asset or another hosted file, then update `js/config.js` if the URL changes.
 
-## Android APK downloads
+## Hosting and security
 
-The download page links to the latest GitHub Release asset at `https://github.com/kartik23232312/talkieetalk-website/releases/latest/download/Talkieetalk.apk`. The APK asset name in the release must match this URL exactly. APK files are excluded from regular Git commits because GitHub rejects individual repository files larger than 100 MiB. Keep the local APK and upload it as a release asset instead.
+Deploy the directory to Cloudflare Pages or Vercel. `_redirects` and `vercel.json` map the clean page URLs. `_headers` and `vercel.json` set browser security headers. GitHub Pages can serve the `.html` page URLs but does not apply those host-specific rewrite/header files.
 
-## SEO
-
-All 11 pages have distinct titles and descriptions plus canonical URLs, Open Graph metadata and a Twitter card. The homepage includes basic `WebSite` JSON-LD. `assets/talkieetalk-social.svg` is the share image. After DNS and HTTPS work, submit the sitemap in the search-console account.
-
-## Supabase and authentication
-
-This site intentionally has no Supabase integration and reads no app database. No schema or auth settings were inspected or changed. If website authentication is later required, inspect the existing schema and auth configuration first, use only a publishable/anon browser key, and never put a service-role key in browser code. Do not create or modify tables or policies without review and approval.
-
-## Contact form
-
-The form validates required fields in the browser, then explains that delivery is not configured. It does not claim a message was sent. Connect an approved service or server endpoint before using it as a contact channel.
-
-## Legal review
-
-The Terms and Conditions now cover use of this informational website; the operator’s verified legal name, address and jurisdiction still need to be supplied, followed by legal review for launch markets. The Privacy Policy remains a draft because hosting, analytics, app data practices and the responsible entity need verification. Premium benefits are described as configurable; no prices or purchase claims are shown.
+The website does not connect to Supabase, process waitlist submissions, send the contact form, or implement app account and voice features. The waitlist form reports that it is not connected and points visitors to support. Before launch, verify that the privacy, terms, age requirement, support process and APK details match the released app and the operator's actual practices.
