@@ -1,9 +1,9 @@
 /* Public website settings. */
 window.TALKIEETALK_CONFIG={
-  apkUrl:'https://github.com/kartik23232312/talkieetalk-website/releases/download/Learning/application-9d52f6cc-a980-4b71-898d-04946f218624.apk',
+  apkUrl:'https://github.com/kartik23232312/talkieetalk-website/releases/download/Learning/application-c71cd345-b25c-46bf-bddb-75c1d8fd1516.apk',
   appVersion:'Learning',
-  apkSize:'152 MB',
+  apkSize:'154 MB',
   androidRequirement:'Android 8.0 or later',
-  sha256:'FA80D1B238E622A2BACB6FE46E3DBA21C419EB42EAE869751B31A21A9D0E1B65',
+  sha256:'97305350777780ED51789CD9146DF14B487949549F1ABC666DFE027F90589FC0',
   playStoreWaitlistEmail:'support@talkieetalk.in'
 };
